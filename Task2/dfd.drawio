@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Страница — 1" id="5X85JCHTyGKecAM8Wczz">
+    <mxGraphModel dx="1722" dy="919" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fintech" value="Финтех сервисы" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="298" y="489" width="161" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ai" value="ИИ сервисы" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="298" y="559" width="161" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="clinics" value="Клинические приложения" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="298" y="419" width="201" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="integration" value="Интеграционный слой" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="528" y="489" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="streams" value="Платформа потоков" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="738" y="489" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lake" value="Хранилище сырых данных" style="shape=partialRectangle;whiteSpace=wrap;html=1;fillColor=#fff;strokeColor=#000;rounded=0;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="942" y="313" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dwh" value="Хранилище данных" style="shape=partialRectangle;whiteSpace=wrap;html=1;rounded=0;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1181" y="484" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="idp" value="Идентификация" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1211" y="286" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="access" value="Управление доступом" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1445" y="286" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="catalog" value="Каталог данных" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1211" y="393" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="reporting" value="Сервис отчетности" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1435" y="484" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="bi" value="BI" style="rounded=0;whiteSpace=wrap;html=1;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="992" y="640" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="clinics" target="integration" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="fintech" target="integration" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="ai" target="integration" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="integration" target="streams" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" style="endArrow=block;strokeColor=#666666;shadow=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="streams" target="aep9bqzxlBZbJ5xsaGtO-3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="958" y="514" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" style="endArrow=block;strokeColor=#666666;shadow=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="aep9bqzxlBZbJ5xsaGtO-3" target="lake" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1048" y="384" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" style="endArrow=block;strokeColor=#666666;shadow=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="aep9bqzxlBZbJ5xsaGtO-3" target="dwh" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1137.964425400557" y="515.124555317507" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="reporting" target="dwh" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="bi" target="dwh" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="aep9bqzxlBZbJ5xsaGtO-8" target="reporting" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1535" y="373" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge11" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="aep9bqzxlBZbJ5xsaGtO-8" target="catalog" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1435" y="343" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge12" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="access" target="idp" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="catalog" target="dwh" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge14" style="endArrow=block;strokeColor=#666666;shadow=0;edgeStyle=orthogonalEdgeStyle;rounded=0;curved=0;" parent="1" source="aep9bqzxlBZbJ5xsaGtO-8" target="access" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1635" y="343" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aep9bqzxlBZbJ5xsaGtO-3" value="Оркестрация ETL" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="972" y="434" width="160" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="aep9bqzxlBZbJ5xsaGtO-8" value="web-портал/витрина данных" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="1431" y="388" width="208" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

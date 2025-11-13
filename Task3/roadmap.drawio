@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram id="roadmap" name="Roadmap">
+    <mxGraphModel dx="653" dy="518" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pQJmpF87CgPY8Ce9RU0h-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q1" target="q2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" value="Этап 1: Портал самообслуживания и Identity Provider (IdP)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="188" y="723" width="280" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="pQJmpF87CgPY8Ce9RU0h-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q2" target="q3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" value="&lt;div&gt;Этап 2: Облачное хранилище данных (DWH) и оркестрация ETL процессов&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="528" y="723" width="320" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="pQJmpF87CgPY8Ce9RU0h-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="q3" target="q4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q3" value="&lt;div&gt;Этап 3: Платформа потоков данных и интеграций&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="891" y="723" width="320" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q4" value="&lt;div&gt;Этап 4: Каталог данных и BI-аналитические витрины&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1256" y="723" width="320" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="endArrow=block;strokeColor=none;shadow=0;" parent="1" source="q1" target="q2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" style="endArrow=block;strokeColor=none;shadow=0;" parent="1" source="q2" target="q3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" style="endArrow=block;strokeColor=none;shadow=0;" parent="1" source="q3" target="q4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="&lt;div&gt;Результат 1: Сокращение времени генерации отчетов&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="198" y="660" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="&lt;div&gt;Результат 2: Независимое развитие доменов и упрощение новых интеграций&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="529" y="661" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" value="&lt;div&gt;Результат 3: Масштабируемость с использованием событийной модели интерфейсов&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="888" y="663" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" value="&lt;div&gt;Результат 4: Обеспечение прозрачности и контроля доступа через ролевое управление&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1269" y="663" width="280" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
