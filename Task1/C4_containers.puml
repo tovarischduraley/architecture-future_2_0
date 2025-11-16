@@ -1,0 +1,50 @@
+@startuml C4_Container
+!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+
+LAYOUT_TOP_DOWN()
+
+Person(employee, "сотрудник", "просматривает, создаёт и анализирует отчёты")
+
+System_Boundary(system, "Агегку 2.0") {
+    Container(access, "Контроль доступа", "Service", "Ролевое управление и журнал событий")
+    Container(portal, "web-портал/витрина данных", "Web", "интерфейс для пользователей")
+    Container(reporting, "Отчётный сервис", "Service", "создание аналитических документов")
+    Container(bi, "BI-система", "BI", "визуализирует данные")
+    Container(catalog, "Реестр данных", "Service", "метаданные и доступ")
+    ContainerDb(dwh, "Агрегированное хранилище", "Cloud DWH", "витрины и отчёты")
+    ContainerDb(datalake, "Сырой Storage", "Object Storage", "архив необработанных данных")
+    ContainerQueue(kafka, "Kafka", "Kafka", "обмен сообщениями")
+    Container(orchestrator, "Airflow", "Scheduler", "запускает пайплайны обработки")
+    Container(idp, "Провайдер идентификации", "IdP", "служба аккаунтов")
+    Container(integration, "Интеграционный модуль", "Bus", "связь с внешними сервисами")
+    Container(gateway, "API-gateway", "API Gateway", "единая точка для интеграции")
+	Container(stream, "Потоковые обработки", Apache Flink, "ФЛК, трансформации в потоке")
+
+}
+
+System_Ext(clinics, "Клинические сервисы", "Внешние приложения")
+System_Ext(fintech, "Финансовые сервисы", "Внешний модуль")
+System_Ext(ai, "AI-платформа", "Внешний модуль")
+
+Rel(employee, gateway, "получает доступ к системе")
+Rel(gateway, portal, "")
+
+Rel(portal, reporting, "заказывает формирование отчёта")
+Rel(portal, bi, "просматривает визуализации")
+Rel(portal, catalog, "ищет необходимые наборы")
+Rel(gateway, idp, "проверка учётных данных")
+Rel(reporting, dwh, "запрашивает витрины")
+Rel(bi, dwh, "читает агрегированные данные")
+Rel(catalog, dwh, "получает метаинформацию")
+Rel(orchestrator, dwh, "наполняет витрины")
+Rel(orchestrator, datalake, "выгружает сырые данные")
+Rel(stream, kafka, "читает/пишет")
+
+Rel(kafka, orchestrator, "передаёт события")
+Rel(integration, kafka, "размещает сообщения")
+Rel(fintech, integration, "обеспечивает интеграцию")
+Rel(ai, integration, "интегрируется")
+Rel(clinics, integration, "отправляет и получает данные")
+Rel(access, idp, "идентифицирует роли")
+
+@enduml
