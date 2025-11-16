@@ -14,19 +14,21 @@ System_Boundary(system, "Агегку 2.0") {
     ContainerDb(dwh, "Агрегированное хранилище", "Cloud DWH", "витрины и отчёты")
     ContainerDb(datalake, "Сырой Storage", "Object Storage", "архив необработанных данных")
     ContainerQueue(kafka, "Kafka", "Kafka", "обмен сообщениями")
-    Container(orchestrator, "ETL-менеджер", "Scheduler", "запускает пайплайны обработки")
+    Container(orchestrator, "Airflow", "Scheduler", "запускает пайплайны обработки")
     Container(idp, "Провайдер идентификации", "IdP", "служба аккаунтов")
     Container(integration, "Интеграционный модуль", "Bus", "связь с внешними сервисами")
     Container(gateway, "API-gateway", "API Gateway", "единая точка для интеграции")
+	Container(stream, "Потоковые обработки", Apache Flink, "ФЛК, трансформации в потоке")
+
 }
 
 System_Ext(clinics, "Клинические сервисы", "Внешние приложения")
 System_Ext(fintech, "Финансовые сервисы", "Внешний модуль")
 System_Ext(ai, "AI-платформа", "Внешний модуль")
 
-Rel(employee, portal, "использует интерфейс")
-Rel(portal, gateway, "API-запросы")
-Rel(portal, access, "авторизация пользователя")
+Rel(employee, gateway, "получает доступ к системе")
+Rel(gateway, portal, "")
+
 Rel(portal, reporting, "заказывает формирование отчёта")
 Rel(portal, bi, "просматривает визуализации")
 Rel(portal, catalog, "ищет необходимые наборы")
@@ -36,6 +38,7 @@ Rel(bi, dwh, "читает агрегированные данные")
 Rel(catalog, dwh, "получает метаинформацию")
 Rel(orchestrator, dwh, "наполняет витрины")
 Rel(orchestrator, datalake, "выгружает сырые данные")
+Rel(stream, kafka, "читает/пишет")
 
 Rel(kafka, orchestrator, "передаёт события")
 Rel(integration, kafka, "размещает сообщения")
